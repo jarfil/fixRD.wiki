@@ -9,7 +9,7 @@ Welcome to the fixRD wiki!
 # Other scripts
 
 * [Dashie image minus text](https://github.com/Spydude84/SaveDashieImgFile)
-* [https://github.com/ReneZeidler/fixRD](fixRD fork using board-bitmap)
+* [fixRD fork using board-bitmap](https://github.com/ReneZeidler/fixRD)
 * [Reddit Place Bot](https://github.com/Zequez/reddit-placebot)
 * https://www.reddit.com/r/place/comments/62sn70/i_created_a_script_to_place_pixels_according_to/
 * https://hastebin.com/igiwosomez.py
