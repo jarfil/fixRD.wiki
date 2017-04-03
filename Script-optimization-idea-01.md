@@ -18,6 +18,8 @@ TODO
 
 # Code
 
+## fetch and manage board-bitmap
+
 * https://www.reddit.com/r/SaveDashie/comments/630jsj/python_script_to_protect_dashie_from_vandalism/dfqoo76/
 
 ```python
