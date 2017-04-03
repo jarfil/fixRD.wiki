@@ -9,7 +9,8 @@ pip install Pillow
 pip install requests
 cd /root/
 apt-get install git
-git clone https://github.com/hithroc/fixRD.git
+#git clone https://github.com/hithroc/fixRD.git
+git clone https://github.com/ReneZeidler/fixRD.git
 cd fixRD/
 python ./img.py USERNAME PASSWORD
 
