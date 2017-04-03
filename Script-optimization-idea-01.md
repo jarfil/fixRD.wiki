@@ -41,3 +41,5 @@ def fetch_canvas():
 canvas = fetch_canvas()
 pixel = canvas[x][y]
 ```
+
+* Implemented: https://github.com/ReneZeidler/fixRD
